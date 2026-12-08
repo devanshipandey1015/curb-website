@@ -1,0 +1,88 @@
+import type { Stop } from "../types";
+
+/**
+ * Hero "street stops". Colours only rearrange the brand palette.
+ * Labels are playful and generic — not a finished menu.
+ */
+export const STOPS: Stop[] = [
+  {
+    id: "india",
+    name: "India",
+    short: "India",
+    subtitle: "Next stop: India",
+    bg: "#A50060",
+    burst: "#FFD52A",
+    burstAlt: "#FFFCE8",
+    ink: "#FFFCE8",
+    kicker: "#FFD52A",
+    stamp: "#FFD52A",
+    foods: [
+      { id: "chilli", icon: "chilli", label: "Chilli!", angle: -98, radius: 36, depth: 0.95, tilt: -12, bob: 3.2, delay: 0 },
+      { id: "samosa", icon: "samosa", label: "Samosa!", angle: -38, radius: 41, depth: 0.55, tilt: 10, bob: 3.8, delay: 0.2 },
+      { id: "chaat", icon: "chaat", label: "Chaat!", angle: 18, radius: 35, depth: 1, tilt: -6, bob: 2.9, delay: 0.4 },
+      { id: "lassi", icon: "lassi", label: "Lassi!", angle: 72, radius: 40, depth: 0.7, tilt: 8, bob: 3.5, delay: 0.15 },
+      { id: "naan", icon: "naan", label: "Naan!", angle: 132, radius: 37, depth: 0.85, tilt: -8, bob: 4.1, delay: 0.35 },
+      { id: "spoon", icon: "spoon", label: "Spoon!", angle: 196, radius: 39, depth: 0.5, tilt: 14, bob: 3.3, delay: 0.1 },
+    ],
+  },
+  {
+    id: "thailand",
+    name: "Thailand",
+    short: "Bangkok",
+    subtitle: "Next stop: Bangkok",
+    bg: "#FFD52A",
+    burst: "#A50060",
+    burstAlt: "#FFFCE8",
+    ink: "#3A0024",
+    kicker: "#A50060",
+    stamp: "#A50060",
+    foods: [
+      { id: "noodles", icon: "noodles", label: "Pad Thai!", angle: -80, radius: 38, depth: 1, tilt: 8, bob: 3.4, delay: 0.05 },
+      { id: "dumpling", icon: "dumpling", label: "Dumpling!", angle: -22, radius: 34, depth: 0.6, tilt: -10, bob: 2.8, delay: 0.25 },
+      { id: "lime", icon: "lime", label: "Lime!", angle: 34, radius: 41, depth: 0.8, tilt: 12, bob: 3.6, delay: 0 },
+      { id: "herbs", icon: "herbs", label: "Herbs!", angle: 92, radius: 36, depth: 0.5, tilt: -6, bob: 4, delay: 0.3 },
+      { id: "chilli", icon: "chilli", label: "Chilli!", angle: 150, radius: 40, depth: 0.9, tilt: 6, bob: 3.1, delay: 0.12 },
+      { id: "fork", icon: "fork", label: "Fork!", angle: 210, radius: 35, depth: 0.65, tilt: -14, bob: 3.7, delay: 0.22 },
+    ],
+  },
+  {
+    id: "europe",
+    name: "Europe",
+    short: "Europe",
+    subtitle: "Next stop: Europe",
+    bg: "#FFFCE8",
+    burst: "#A50060",
+    burstAlt: "#FFD52A",
+    ink: "#3A0024",
+    kicker: "#A50060",
+    stamp: "#A50060",
+    foods: [
+      { id: "croissant", icon: "croissant", label: "Croissant!", angle: -108, radius: 37, depth: 0.85, tilt: -8, bob: 3.5, delay: 0.1 },
+      { id: "crepe", icon: "crepe", label: "Crêpes!", angle: -48, radius: 40, depth: 0.55, tilt: 9, bob: 3, delay: 0 },
+      { id: "pretzel", icon: "pretzel", label: "Pretzel!", angle: 8, radius: 34, depth: 1, tilt: -4, bob: 3.9, delay: 0.28 },
+      { id: "baguette", icon: "baguette", label: "Baguette!", angle: 64, radius: 41, depth: 0.7, tilt: 11, bob: 3.2, delay: 0.16 },
+      { id: "fork", icon: "fork", label: "Fork!", angle: 124, radius: 36, depth: 0.48, tilt: -12, bob: 4.2, delay: 0.34 },
+      { id: "spoon", icon: "spoon", label: "Spoon!", angle: 188, radius: 39, depth: 0.78, tilt: 7, bob: 3.3, delay: 0.08 },
+    ],
+  },
+  {
+    id: "bakery",
+    name: "Bakery",
+    short: "Bakery",
+    subtitle: "Next stop: the bakery",
+    bg: "#A50060",
+    burst: "#FFFCE8",
+    burstAlt: "#FFD52A",
+    ink: "#FFFCE8",
+    kicker: "#FFD52A",
+    stamp: "#FFD52A",
+    foods: [
+      { id: "cannoli", icon: "cannoli", label: "Cannoli!", angle: -88, radius: 38, depth: 0.9, tilt: 6, bob: 3.1, delay: 0 },
+      { id: "flan", icon: "flan", label: "Flan!", angle: -28, radius: 34, depth: 0.58, tilt: -11, bob: 3.6, delay: 0.2 },
+      { id: "dateCake", icon: "dateCake", label: "Date cake!", angle: 28, radius: 41, depth: 1, tilt: 8, bob: 2.9, delay: 0.12 },
+      { id: "croissant", icon: "croissant", label: "Croissant!", angle: 86, radius: 36, depth: 0.66, tilt: -7, bob: 4, delay: 0.3 },
+      { id: "spoon", icon: "spoon", label: "Spoon!", angle: 146, radius: 40, depth: 0.5, tilt: 13, bob: 3.4, delay: 0.06 },
+      { id: "fork", icon: "fork", label: "Fork!", angle: 206, radius: 35, depth: 0.8, tilt: -9, bob: 3.8, delay: 0.24 },
+    ],
+  },
+];
